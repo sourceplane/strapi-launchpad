@@ -1,5 +1,11 @@
 # strapi-launchpad
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build strapi-launchpad on Orunbase →](https://orunbase.com/baselines/strapi-launchpad/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 The Next.js front end of [LaunchPad](https://github.com/strapi/LaunchPad)
 (the template Vercel lists as LaunchPad: Next.js × Strapi Starter) — a
 marketing site whose home page is built from Strapi's dynamic zones, with
